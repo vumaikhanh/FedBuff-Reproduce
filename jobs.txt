@@ -1,0 +1,12 @@
+--algo fedasync --eta_l 100 --eta_g 6.4e-05 --beta 0 --seed 0
+--algo fedavgm --eta_l 10 --eta_g 0.00102 --beta 0.9 --seed 0
+--algo fedavg --eta_l 10 --eta_g 0.00102 --beta 0 --seed 0
+--algo fedprox --eta_l 10 --eta_g 0.00102 --beta 0 --mu 0.001 --seed 0
+--algo fedasync --eta_l 100 --eta_g 6.4e-05 --beta 0 --seed 1
+--algo fedavgm --eta_l 10 --eta_g 0.00102 --beta 0.9 --seed 1
+--algo fedavg --eta_l 10 --eta_g 0.00102 --beta 0 --seed 1
+--algo fedprox --eta_l 10 --eta_g 0.00102 --beta 0 --mu 0.001 --seed 1
+--algo fedasync --eta_l 100 --eta_g 6.4e-05 --beta 0 --seed 2
+--algo fedavgm --eta_l 10 --eta_g 0.00102 --beta 0.9 --seed 2
+--algo fedavg --eta_l 10 --eta_g 0.00102 --beta 0 --seed 2
+--algo fedprox --eta_l 10 --eta_g 0.00102 --beta 0 --mu 0.001 --seed 2

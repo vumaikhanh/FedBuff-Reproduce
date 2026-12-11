@@ -1,0 +1,5 @@
+method,eta_l,eta_g,beta,x paper,to 60% (k),best acc,trips run (k),staleness
+FedAsync,100,6.4e-05,0,1,80,0.611,80,983
+FedAvgM,10,0.00102,0.9,1,130,0.604,130,0
+FedAvg,10,0.00102,0,1,-,0.558,600,0
+FedProx,10,0.00102,0,1,-,0.558,600,0
